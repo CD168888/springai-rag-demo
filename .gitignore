@@ -1,0 +1,56 @@
+# 编译生成的字节码文件
+*.class
+
+# 项目构建目录（Maven/Gradle）
+target/
+build/
+out/
+classes/
+
+# Maven相关文件
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Gradle相关文件
+.gradle/
+gradle/
+gradlew
+gradlew.bat
+*.gradle
+!gradle-wrapper.jar
+
+# IDE配置文件（IntelliJ IDEA）
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# IDE配置文件（Eclipse）
+.classpath
+.project
+.settings/
+bin/
+
+# IDE配置文件（VS Code）
+.vscode/
+*.code-workspace
+.history/
+
+# 日志文件
+logs/
+*.log
+
+# 临时文件
+tmp/
+temp/
+
+# 系统自动生成的文件
+.DS_Store  # MacOS
+Thumbs.db  # Windows

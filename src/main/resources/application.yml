@@ -1,0 +1,27 @@
+server:
+  port: 8080  # 服务器端口配置
+
+spring:
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:}  # OpenAI API密钥，从环境变量获取
+      chat:
+        options:
+          model: gpt-4o-mini  # 默认聊天模型
+      embedding:
+        options:
+          model: text-embedding-3-small  # 默认嵌入模型
+
+    vectorstore:
+      qdrant:
+        host: qdrant  # Qdrant向量存储主机地址
+        port: 6334  # Qdrant向量存储端口
+        collection-name: rag_collection  # 向量存储集合名称
+        use-tls: false  # 是否使用TLS加密连接
+        initialize-schema: true  # 是否初始化数据库模式
+
+  messages:
+    encoding: UTF-8  # 消息编码格式，支持中文输入
+    basename: messages  # 消息资源文件基础名称
+    cache-seconds: -1  # 消息缓存时间（-1表示不缓存）
+    fallback-to-system-locale: false  # 是否回退到系统默认语言环境
